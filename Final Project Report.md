@@ -6,7 +6,7 @@ My project idea was to create a Fallout 4 lookup database for all of the weapon 
 
 ## Architecture
 
-![architecture](Fallout4WeaponsMod.png)
+![architecture](FalloutWeaponsMod.png)
 
 ## Key Learnings
 
